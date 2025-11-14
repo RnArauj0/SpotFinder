@@ -1,0 +1,48 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Firebase Credentials ###
+# Archivos JSON de credenciales de Firebase
+*firebase*.json
+firebase-adminsdk*.json
+serviceAccountKey.json
+src/main/resources/iot-innovators-d423f-319c52e7ecc3.json
+
+# Archivos temporales de configuración
+firebase_base64.txt
+.env
+.env.local
+*.key
+*.pem
+
